@@ -31,8 +31,8 @@ I got my first taste of coding back in middle school, but didn’t dive in deep 
 | [portal.eggnest.ai](https://portal.eggnest.ai) | — | AI services platform — I built the dynamic navbar and scheduling system |
 
 #### Other Projects
-<a href="https://github.com/Jaynuke79/AutoMenu">
-  <img height=100 align="center" src="https://github-readme-stats-beta-six-31.vercel.app/api/pin/?username=Jaynuke79&repo=AutoMenu&theme=chartreuse-dark&description_lines_count=2" />
+<a href="https://github.com/Jaynuke79/Intentionally-Vulnerable-Bad-rAG">
+  <img height=100 align="center" src="https://github-readme-stats-beta-six-31.vercel.app/api/pin/?username=Jaynuke79&repo=Intentionally-Vulnerable-Bad-rAG&theme=chartreuse-dark&description_lines_count=2" />
 </a>
 <a href="https://github.com/Jaynuke79/PokemonDetector">
   <img height=100 align="center" src="https://github-readme-stats-beta-six-31.vercel.app/api/pin/?username=Jaynuke79&repo=PokemonDetector&theme=chartreuse-dark&description_lines_count=2" />
@@ -40,6 +40,10 @@ I got my first taste of coding back in middle school, but didn’t dive in deep 
 <a href="https://github.com/Jaynuke79/100PrisonerProblem">
   <img height=100 align="center" src="https://github-readme-stats-beta-six-31.vercel.app/api/pin/?username=Jaynuke79&repo=100PrisonerProblem&theme=chartreuse-dark&description_lines_count=2" />
 </a>
+<a href="https://github.com/Jaynuke79/AutoMenu">
+  <img height=100 align="center" src="https://github-readme-stats-beta-six-31.vercel.app/api/pin/?username=Jaynuke79&repo=AutoMenu&theme=chartreuse-dark&description_lines_count=2" />
+</a>
+
 
 ### My Language Breakdown
 [![Top Langs](https://github-readme-stats-beta-six-31.vercel.app/api/top-langs/?username=Jaynuke79&size_weight=0.1&count_weight=0.9&theme=chartreuse-dark&&layout=pie&exclude_repo=github-readme-stats,Portfolio,Jaynuke79,test_pages)](https://github.com/anuraghazra/github-readme-stats)
